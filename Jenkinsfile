@@ -1,6 +1,9 @@
 pipeline {
     agent any
-
+    tools {
+        jdk 'JDK 25'
+        maven 'Maven-3.10'
+    }
     environment {
         DOCKER_IMAGE = "jithin93809/dm"
         IMAGE_TAG = "build-${BUILD_NUMBER}"

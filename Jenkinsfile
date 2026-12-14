@@ -51,8 +51,8 @@ pipeline {
                 ]) {
                     bat '''
                         echo %DOCKER_PASSWORD%| docker login -u %DOCKER_USERNAME% --password-stdin
-                        docker push %DOCKER_IMAGE%:%IMAGE_TAG%
-                        docker push %DOCKER_IMAGE%:latest
+                        docker push jithin93809/dm:build-2
+                        docker push jithin93809/dm:latest
                         docker logout
                     '''
                 }
